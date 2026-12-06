@@ -2,15 +2,13 @@
 ===============================================================================
 Quality Checks
 ===============================================================================
-Script Purpose:
-    This script performs quality checks to validate the integrity, consistency,
-    and accuracy of the Gold Layer. These checks ensure:
-    - Uniqueness of surrogate keys in dimension tables.
-    - Referential integrity between fact and dimension tables.
-    - Validation of relationships in the data model for analytical purposes.
+Validates the integrity, consistency, and accuracy of the Gold layer:
+    - Surrogate keys are unique in the dimension tables.
+    - Fact tables reference existing dimension records (referential integrity).
+    - Relationships in the data model work correctly for analysis.
 
-Usage Notes:
-    - Investigate and resolve any discrepancies found during the checks.
+Usage:
+    Investigate and fix any discrepancies the checks find.
 ===============================================================================
 */
 
