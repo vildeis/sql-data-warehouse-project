@@ -6,6 +6,17 @@ I'm **Evgeniia Vildeis**, a **junior data analyst** with a passion for turning r
 
 ---
 
+## 🏗️ Data Architecture
+
+This project uses the Medallion Architecture, which is organized into **Bronze**, **Silver**, and **Gold** layers:
+
+![High Level Architecture](docs/Data%20Architecture.png)
+
+1. **Bronze Layer**: Holds raw data exactly as it arrives from the source systems. CSV files are loaded into a SQL Server database.
+2. **Silver Layer**: Cleans, standardizes, and normalizes the data so it is ready for analysis.
+3. **Gold Layer**: Contains business-ready data organized into a star schema for reporting and analytics.
+---
+
 ## 🚀 Project Requirements
 
 ### Building the Data Warehouse (Data Engineering)
