@@ -2,18 +2,16 @@
 ===============================================================================
 Quality Checks
 ===============================================================================
-Script Purpose:
-    This script performs various quality checks for data consistency, accuracy,
-    and standardization across the 'silver' layer. It includes checks for:
+Checks the consistency, accuracy, and standardization of the Silver layer:
     - Null or duplicate primary keys.
     - Unwanted spaces in string fields.
-    - Data standardization and consistency.
-    - Invalid date ranges and orders.
-    - Data consistency between related fields.
+    - Inconsistent or non-standard values.
+    - Invalid date ranges and wrong date order.
+    - Inconsistencies between related fields.
 
-Usage Notes:
-    - Run these checks after data loading Silver Layer.
-    - Investigate and resolve any discrepancies found during the checks.
+Usage:
+    Run these checks after loading the Silver layer.
+    Investigate and fix any discrepancies they find.
 ===============================================================================
 */
 
