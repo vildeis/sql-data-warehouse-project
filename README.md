@@ -2,7 +2,8 @@
 
 [![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)
 
-Welcome to the Data Warehouse and Analytics Project! 🚀 I'm **Evgeniia Vildeis**, a **junior data analyst** with a passion for turning raw data into clear insights. This repository is my hands-on work from the [The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero](https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/) course by **Baraa Khatib Salkini** (**Data With Baraa**), covering the full path from building a data warehouse to generating insights. 
+Welcome to the Data Warehouse and Analytics Project! 🚀 I'm **Evgeniia Vildeis**, a **junior data analyst** with a passion for turning raw data into clear insights. This repository is my hands-on work from the [The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero](https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/) course by **Baraa Khatib Salkini** (**Data With Baraa**), covering the full path from building a data warehouse to generating insights. Let's connect! You can find me on [LinkedIn](https://www.linkedin.com/in/vildeis/).
+
 ---
 
 ## 🚀 Project Requirements
