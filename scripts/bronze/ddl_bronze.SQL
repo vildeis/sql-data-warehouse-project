@@ -2,10 +2,8 @@
 ===============================================================================
 DDL Script: Create Bronze Tables
 ===============================================================================
-Script Purpose:
-    This script creates tables in the 'bronze' schema, dropping existing tables
-    if they already exist.
-    Run this script to re-define the DDL structure of 'bronze' Tables
+Creates the tables in the 'bronze' schema. Existing tables are dropped first.
+Run this script to redefine the structure of the bronze tables.
 ===============================================================================
 */
 
