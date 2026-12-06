@@ -2,10 +2,8 @@
 ===============================================================================
 DDL Script: Create Silver Tables
 ===============================================================================
-Script Purpose:
-    This script creates tables in the 'silver' schema, dropping existing tables
-    if they already exist.
-      Run this script to re-define the DDL structure of 'silver' Tables
+Creates the tables in the 'silver' schema. Existing tables are dropped first.
+Run this script to redefine the structure of the silver tables.
 ===============================================================================
 */
 
