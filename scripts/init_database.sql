@@ -2,15 +2,14 @@
 =============================================================
 Create Database and Schemas
 =============================================================
-Script Purpose:
-    This script creates a new database named 'DataWarehouse' after checking if it already exists.
-    If the database exists, it is dropped and recreated. Additionally, the script sets up three schemas
-    within the database: 'bronze', 'silver', and 'gold'.
+Creates the 'DataWarehouse' database. If it already exists, it is dropped and
+recreated. The script also creates three schemas inside it: 'bronze', 'silver',
+and 'gold'.
 
 WARNING:
-    Running this script will drop the entire 'DataWarehouse' database if it exists.
-    All data in the database will be permanently deleted. Proceed with caution
-    and ensure you have proper backups before running this script.
+    Running this script drops the entire 'DataWarehouse' database if it exists,
+    and all data in it will be permanently deleted. Make sure you have backups
+    before running it.
 */
 
 USE master;
