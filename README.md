@@ -42,4 +42,4 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 Hi there! I'm **Evgeniia Vildeis**. I'm building this project as part of the [The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero](https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/) course by **Baraa Khatib Salkini** (**Data With Baraa**).
 
-Let's stay in touch! Connect with me on [LinkedIn](www.linkedin.com/in/vildeis).
+Let's stay in touch! Connect with me on [LinkedIn](https://www.linkedin.com/in/vildeis/).
